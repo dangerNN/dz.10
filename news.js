@@ -18,11 +18,12 @@ export class News{
 
     print(){
         document.body.innerHTML += `
-        <div style="margin-bottom:10px; border-bottom:1px solid #ccc;">
+        <div style="margin-bottom:10px; border-bottom:1px solid #ccc; padding-bottom:8px;">
             <p><strong>Заголовок:</strong> ${this.title}</p>
             <p><strong>Текст:</strong> ${this.text}</p>
             <p><strong>Теги:</strong> ${this.tags.join(", ")}</p>
             <p><strong>Дата:</strong> ${this.getDateInfo()}</p>
         </div>
-    `;}
+    `;
+    }
 }
